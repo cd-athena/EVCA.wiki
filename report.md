@@ -10,6 +10,6 @@ To reproduce the results published in the paper the instructions below can be fo
 
 4. Encode YUV files using HEVC encoder at fixed QP.
 
-`ffmpeg -s 3840x2160 -r 60 -i video_name.yuv -c:v libx265 -y video_name_encoded.mp4`
+`ffmpeg -s 3840x2160 -r 60 -i video_name.yuv -c:v libx265 -qp 22 -y video_name_encoded.mp4`
 
 5. Calculate correlation between the encoded video bitrate and the results extracted from EVCA output.
