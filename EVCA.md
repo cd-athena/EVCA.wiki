@@ -13,6 +13,9 @@
 
    Input yuv file.
 
+* `-d /--directory`
+
+   Directory to multiple yuv files.
 
 * `-r /--resolution`
 
@@ -24,7 +27,11 @@
 
 * `-m /--method`
 
-   Feature extraction method [VCA, EVCA, SITI]. The default is EVCA. 
+   Feature extraction method [VCA, EVCA, SITI]. The default is EVCA.
+ 
+* `-t /--transform`
+
+   Transform method [DCT, DWT, DCT_B]. The default is DCT. 
 
 * `-b /--block_size`          
 
